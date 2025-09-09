@@ -1,0 +1,20 @@
+form {
+    padding: 15px;
+    border: 2px solid black;
+    width: 300px;
+    float: left;
+    margin: 10px;
+}
+
+.clear {
+    clear: both;
+}
+
+label {
+    display: inline-block;
+    margin: 10px 0px;
+}
+
+table {
+    margin-top: 15px;
+}
